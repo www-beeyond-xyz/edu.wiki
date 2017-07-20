@@ -1,4 +1,6 @@
-{{toc}}
+* To generate TOC: 
+   * read: https://stackoverflow.com/questions/9721944/automatic-toc-in-github-flavoured-markdown
+   * use Python script: https://github.com/amaiorano/md-to-toc
 
 # Introduction to Content Version (Revision) Controlling
 
