@@ -2,7 +2,7 @@
    * read: https://stackoverflow.com/questions/9721944/automatic-toc-in-github-flavoured-markdown
    * use Python script: https://github.com/amaiorano/md-to-toc
 
-The content is solely comprised of notes or quotes Wiki, Stack Overflow and other web resources.
+The content is solely comprised of notes or quoting Wiki, Stack Overflow and other on-line resources, i.e. it's not orginal.
 
 # Introduction to Content Version (Revision) Controlling
 
